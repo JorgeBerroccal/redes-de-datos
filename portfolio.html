@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Portafolio de evidencias</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <a href="#contenido" class="saltar">Saltar al contenido principal</a>
+
+        <header>
+            <h1 id="titulo-principal">Portafolio de evidencias</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="topologies.html">Topologías</a></li>
+                <li><a href="osi_model.html">Modelo OSI</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li><a href="equipment.html">Equipos</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+            </ul>
+        </nav>
+
+        <main id="contenido">
+
+            <!-- ===== Presentación ===== -->
+            <section>
+                <h2>Sobre este portafolio</h2>
+                <p>Este sitio sobre <strong>Redes de Datos</strong> no se construyó de una vez:
+                    es el resultado acumulado de diez laboratorios del curso de
+                    <strong>Desarrollo Web (IS-882)</strong>. Cada laboratorio aportó una capa, y
+                    todas conviven en las ocho páginas que estás navegando.</p>
+                <p>En lugar de entregar diez ejercicios sueltos, decidí aplicar cada uno sobre el
+                    mismo proyecto. Esta página documenta esa decisión: qué pedía cada laboratorio,
+                    cómo lo adapté al tema de redes, dónde se ve el resultado y qué aprendí.</p>
+                <p>Autor: <strong>Jorge Luis</strong> &mdash; Ingeniería de Sistemas, UNSCH.
+                    Última actualización:
+                    <time datetime="2026-12-01">1 de diciembre de 2026</time>.
+                </p>
+            </section>
+
+            <!-- ===== Tabla resumen ===== -->
+            <section>
+                <h2>Resumen de cobertura</h2>
+                <table>
+                    <caption>Tabla 1: Laboratorios, archivos producidos y técnicas aplicadas</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">N.º</th>
+                            <th scope="col">Laboratorio</th>
+                            <th scope="col">Archivos</th>
+                            <th scope="col">Técnicas aplicadas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Crear una página web</td>
+                            <td>index.html</td>
+                            <td>DOCTYPE, head, body, h1-h3, p, ul, ol, comentarios</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Varias páginas</td>
+                            <td>about.html, topologies.html, osi_model.html</td>
+                            <td>Enlaces relativos, barra de navegación, img con alt, terminal</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>HTML semántico</td>
+                            <td>Las 4 páginas de entonces</td>
+                            <td>header, nav, main, section, article, aside, footer, figure, time</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Formularios</td>
+                            <td>contact.html</td>
+                            <td>form, fieldset, legend, label, 7 tipos de input, textarea, FormData</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Tablas</td>
+                            <td>equipment.html</td>
+                            <td>caption, thead, tbody, tfoot, th, colspan, ordenamiento con JS</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Video y audio</td>
+                            <td>video.html, archivos .vtt</td>
+                            <td>video, source, track, poster, reproductor propio con JS</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Introducción a CSS</td>
+                            <td>mystyles.css</td>
+                            <td>Selectores, clases, identificadores, hoja externa con link</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Rejillas CSS</td>
+                            <td>mystyles.css, las 7 páginas</td>
+                            <td>display grid, grid-template-columns, repeat, minmax, spanning</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Accesibilidad</td>
+                            <td>Todo el sitio</td>
+                            <td>Lighthouse, enlace de salto, scope, contraste, foco visible</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Variables CSS</td>
+                            <td>mystyles.css</td>
+                            <td>:root, var(), tematización completa del sitio</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- ===== Laboratorio 1 ===== -->
+            <section>
+                <h2>Laboratorio 1: Crear una página web</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Construir una primera página HTML con la estructura mínima, un encabezado y
+                        un párrafo sobre un tema libre.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>Elegí <strong>Redes de Datos</strong> como tema, por ser afín a mi carrera y
+                        por dar material suficiente para crecer en los laboratorios siguientes.
+                        Amplié la plantilla con secciones propias sobre tipos de redes, dispositivos
+                        y el modelo OSI.</p>
+                </article>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>Lo que más me costó al inicio no fue escribir las etiquetas sino
+                        <em>cerrarlas en orden</em>. Entender que el HTML son cajas dentro de cajas
+                        cambió mi forma de leer el código.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 2 ===== -->
+            <section>
+                <h2>Laboratorio 2: De una página a un sitio</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Separar el contenido en varias páginas enlazadas y construir una barra de
+                        navegación coherente, presente e idéntica en todas ellas.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>En lugar de las tres páginas mínimas creé cuatro, recuperando el contenido
+                        del modelo OSI que ya tenía y agregando una página de topologías. Los
+                        nombres de archivo quedaron en inglés y en minúsculas, como pedía la guía,
+                        mientras que el contenido visible está en español.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/lab02_navegacion.png"
+                        alt="Página de inicio con la barra de navegación y el diagrama de red">
+                    <figcaption>Figura 1: La navegación enlaza las ocho páginas del sitio.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>El laboratorio plantea una pregunta que resultó clave: por qué cada página
+                        debe mostrar <em>todos</em> los enlaces, incluido el de sí misma. Sin eso,
+                        el visitante no puede saber cuántas secciones tiene el sitio.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 3 ===== -->
+            <section>
+                <h2>Laboratorio 3: HTML semántico</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Reemplazar la maquetación genérica por etiquetas que describen el
+                        significado de cada parte: <code>header</code>, <code>nav</code>,
+                        <code>main</code>, <code>section</code>, <code>article</code>,
+                        <code>aside</code> y <code>footer</code>.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>Apliqué la estructura a las cuatro páginas existentes. Cada topología y cada
+                        dispositivo de red quedaron como <code>article</code>, porque se entienden
+                        por sí solos; el dato histórico sobre ARPANET quedó como <code>aside</code>,
+                        por ser complementario.</p>
+                </article>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>El error que cometí fue colocar <code>main</code> envolviendo solo una
+                        sección, dejando fuera el resto del contenido. Entender que
+                        <code>main</code> es único por página y debe contener todo lo propio de ella
+                        &mdash;y nada de lo que se repite&mdash; fue el aprendizaje central.
+                        Visto en perspectiva, este laboratorio fue en realidad el primero de
+                        accesibilidad, aunque no lo dijera.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 4 ===== -->
+            <section>
+                <h2>Laboratorio 4: Formularios</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Construir un formulario con nueve controles de distinto tipo e interceptar su
+                        envío con JavaScript para mostrar los datos en la consola.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>El PDF lo llamaba <code>form.html</code> con campos genéricos; lo convertí en
+                        <code>contact.html</code>, la página de contacto que la navegación ya
+                        anticipaba, y di sentido a cada campo dentro del tema: el selector de color
+                        sirve para resaltar diagramas de red, y el archivo adjunto para enviar un
+                        diagrama propio. Agrupé los controles en dos <code>fieldset</code>.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/lab04_formulario_consola.png"
+                        alt="Consola del navegador mostrando los nueve campos del formulario con sus valores">
+                    <figcaption>Figura 2: FormData recoge los nueve campos por su atributo
+                        <code>name</code>.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>La consola reveló algo que ninguna explicación teórica me habría hecho sentir
+                        igual: el campo de contraseña aparece <strong>en texto plano</strong>.
+                        <code>type="password"</code> oculta los caracteres en pantalla, pero no
+                        protege el dato. La seguridad real la da HTTPS, no el tipo de campo ni el
+                        método POST, pese a que el material lo describía como "envío seguro".</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 5 ===== -->
+            <section>
+                <h2>Laboratorio 5: Tablas</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Construir una tabla con estructura semántica completa &mdash;
+                        <code>caption</code>, <code>thead</code>, <code>tbody</code>,
+                        <code>tfoot</code>&mdash; y ordenarla al hacer clic en los encabezados.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>El ejemplo era una tabla de venta de libros. Creé <code>equipment.html</code>
+                        con el equipamiento necesario para una red LAN y sus precios en soles, de
+                        modo que el <code>tfoot</code> tuviera un total real que mostrar y la
+                        columna numérica justificara el ordenamiento.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/lab05_tabla_equipos.png"
+                        alt="Tabla de equipos de red ordenada por precio, con total en el pie">
+                    <figcaption>Figura 3: La tabla ordenada por precio; el total permanece fijo en el
+                        <code>tfoot</code>.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>Aquí se ve por qué <code>tbody</code> no es decorativo: el script ordena solo
+                        sus filas, de modo que el encabezado y el total quedan en su sitio. Sin esa
+                        separación, el total se mezclaría con los datos. También comprobé que HTML
+                        no calcula: ese total lo escribo yo y nadie me avisa si queda mal.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 6 ===== -->
+            <section>
+                <h2>Laboratorio 6: Video y audio</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Incrustar video con <code>source</code>, <code>poster</code> y subtítulos
+                        mediante <code>track</code>, y conocer un reproductor personalizado con
+                        CSS y JavaScript.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>En vez de tres archivos sueltos reuní las tres etapas en
+                        <code>video.html</code>, una sección por etapa. Los subtítulos
+                        <code>.vtt</code> los escribí yo mismo en español, en lugar de usar los del
+                        paquete del curso.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/lab06_video_subtitulos.png"
+                        alt="Reproductor de video mostrando los subtítulos en español">
+                    <figcaption>Figura 4: Subtítulos propios en formato WebVTT.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>Los subtítulos solo cargan si la página se sirve por HTTP; abriéndola con
+                        doble clic el navegador los bloquea. Eso me obligó a entender la diferencia
+                        entre <code>file:///</code> y un servidor local, que hasta entonces usaba
+                        sin pensar.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 7 ===== -->
+            <section>
+                <h2>Laboratorio 7: Introducción a CSS</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Aplicar estilos con una etiqueta <code>style</code>, usar clases e
+                        identificadores, y finalmente trasladar todo a una hoja externa enlazada
+                        con <code>link</code>.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>Trabajé sobre <code>about.html</code> y luego enlacé <code>mystyles.css</code>
+                        desde las siete páginas. Aproveché el laboratorio para saldar deudas de los
+                        anteriores: el <code>border="1"</code> obsoleto de las tablas pasó a
+                        <code>border-collapse</code>, los <code>&lt;br&gt;</code> del formulario
+                        pasaron a <code>display: block</code> en las etiquetas, y los anchos fijos
+                        de imágenes y videos pasaron a <code>max-width</code>, que además los vuelve
+                        adaptables.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/lab07_antes_sin_css.png" alt="El sitio antes de aplicar CSS">
+                    <figcaption>Figura 5: La página de inicio con la hoja de estilos desactivada.
+    El contenido está completo y es legible, pero sin presentación.</figcaption>
+                </figure>
+                <figure class="evidencia">
+                    <img src="img/lab07_despues_con_css.png" alt="El mismo sitio después de aplicar CSS">
+                    <figcaption>Figura 6: El mismo documento HTML, sin una sola etiqueta cambiada,
+                    con la hoja de estilos activa.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>El valor de la hoja externa solo se entiende con un sitio de varias páginas:
+                        siete líneas <code>link</code> cambiaron el aspecto de todo el sitio a la
+                        vez. En una página suelta, esa etapa habría sido un trámite sin sentido.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 8 ===== -->
+            <section>
+                <h2>Laboratorio 8: Rejillas CSS</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Convertir el diseño en una cuadrícula con <code>display: grid</code>,
+                        controlar columnas y filas, y lograr que un bloque abarque dos columnas y
+                        dos filas.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>Apliqué dos rejillas: una general para la página y otra para las tarjetas de
+                        topologías y dispositivos. En lugar de un número fijo de columnas usé
+                        <code>repeat(auto-fit, minmax(220px, 1fr))</code>, que ajusta la cantidad al
+                        ancho disponible y funciona igual en celular que en escritorio.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/lab08_rejilla_tarjetas.png"
+                        alt="Las topologías dispuestas en tarjetas, con Estrella ocupando un bloque mayor">
+                    <figcaption>Figura 7: Estrella abarca dos columnas y dos filas mediante
+                        <code>span</code>.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>Este laboratorio me hizo descartar una técnica en lugar de usarla: el
+                        <code>float</code> del laboratorio anterior servía para rodear una foto de
+                        perfil con texto, pero no para maquetar. Grid es la herramienta correcta
+                        para eso.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 9 ===== -->
+            <section>
+                <h2>Laboratorio 9: Accesibilidad</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Evaluar una página propia con una herramienta de accesibilidad, corregir los
+                        problemas detectados y reflexionar sobre el proceso.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>El verificador que indicaba el material no respondía, así que usé
+                        <strong>Lighthouse</strong>, integrado en el navegador. Evalué
+                        <code>contact.html</code> y <code>equipment.html</code>, las dos páginas más
+                        complejas del sitio.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/lighthouse_contact_100.png"
+                        alt="Informe de Lighthouse con puntaje 100 en accesibilidad para contact.html">
+                    <figcaption>Figura 8: Puntaje 100 en accesibilidad.</figcaption>
+                </figure>
+                <article>
+                    <h3>El hallazgo principal</h3>
+                    <p>El puntaje fue <strong>100 antes y 100 después</strong> de mis correcciones.
+                        Lejos de ser un problema, ese es el resultado más interesante del
+                        laboratorio: <strong>un 100 significa "no encontré errores de los que sé
+                            buscar", no "esta página es accesible"</strong>. Lighthouse verifica
+                        aproximadamente un tercio de los criterios y lista aparte nueve
+                        comprobaciones que declara imposibles de automatizar.</p>
+                    <p>Las cuatro mejoras que apliqué &mdash;enlace para saltar la navegación,
+                        contorno de foco visible, <code>scope</code> en los encabezados de tabla y
+                        un azul más oscuro en los subtítulos&mdash; no movieron el número, y sin
+                        embargo son mejoras reales.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/a11y_antes_foco_por_defecto.png"
+                        alt="Antes: el foco del teclado entra directo al menú con el contorno por defecto">
+                    <figcaption>Figura 9: Antes. La primera pulsación de Tab entra al menú.</figcaption>
+                </figure>
+                <figure class="evidencia">
+                    <img src="img/a11y_despues_enlace_salto.png"
+                        alt="Después: aparece el enlace para saltar al contenido principal">
+                    <figcaption>Figura 10: Después. Aparece el enlace de salto, que ahorra siete
+                        pulsaciones en cada página.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>Me sorprendió que un azul que en pantalla se veía perfectamente legible
+                        estuviera al límite del contraste exigido. El ojo no es un medidor.</p>
+                    <p>Y confirmé que casi toda mejora de accesibilidad beneficia a cualquiera: el
+                        contraste alto sirve a quien usa el celular bajo el sol, los subtítulos a
+                        quien mira un video sin audio, y la etiqueta <code>label</code> enlazada
+                        agranda el área donde se puede hacer clic.</p>
+                </article>
+            </section>
+
+            <!-- ===== Laboratorio 10 ===== -->
+            <section>
+                <h2>Laboratorio 10: Variables CSS</h2>
+                <article>
+                    <h3>Qué pedía</h3>
+                    <p>Definir una paleta con variables en <code>:root</code> y aplicarlas con
+                        <code>var()</code> para poder cambiar el tema del sitio desde un solo
+                        lugar.</p>
+                </article>
+                <article>
+                    <h3>Cómo lo adapté</h3>
+                    <p>Convertí las treinta y tantas apariciones de colores escritos a mano en ocho
+                        variables con nombres por función, no por apariencia:
+                        <code>--color-primario</code> en lugar de <code>--azul-oscuro</code>, para
+                        que el nombre siga teniendo sentido si el color cambia.</p>
+                </article>
+                <figure class="evidencia">
+                    <img src="img/tema_claro.png" alt="El sitio con la paleta clara original">
+                    <figcaption>Figura 11: Paleta original.</figcaption>
+                </figure>
+                <figure class="evidencia">
+                    <img src="img/tema_oscuro.png" alt="El mismo sitio con una paleta oscura">
+                    <figcaption>Figura 12: El mismo sitio tras editar ocho líneas.</figcaption>
+                </figure>
+                <article>
+                    <h3>Reflexión</h3>
+                    <p>Las variables son la versión en código de una decisión que ya había tomado al
+                        inicio, cuando definí la paleta en una tabla antes de escribir una sola
+                        regla. Y repiten la idea del laboratorio de hojas externas un nivel más
+                        adentro: allí centralicé el estilo de siete páginas en un archivo; aquí
+                        centralicé la paleta de ese archivo en ocho líneas.</p>
+                </article>
+            </section>
+
+            <!-- ===== Decisiones propias ===== -->
+            <section>
+                <h2>Decisiones propias y su justificación</h2>
+                <p>En varios puntos me aparté de lo que indicaba el material. Estas son las
+                    decisiones y el motivo de cada una:</p>
+                <ul>
+                    <li><strong>No envolví cada sección en un <code>div</code></strong> para la
+                        rejilla, como pedía el laboratorio 8. CSS Grid trata como celdas a los hijos
+                        directos del contenedor, sean <code>div</code> o <code>header</code>, así
+                        que esos envoltorios solo habrían ensuciado el HTML semántico del
+                        laboratorio 3.</li>
+                    <li><strong>Descarté <code>float</code> en el diagrama de red.</strong> El
+                        ejemplo lo aplicaba a una foto de perfil de 75&nbsp;px; mi diagrama incluye
+                        VLAN, direcciones IP y una leyenda, y a ese tamaño sería ilegible.</li>
+                    <li><strong>Acoté los selectores del reproductor de video</strong> a
+                        <code>.player video</code> y <code>.controls button</code>. Tal como venían,
+                        afectaban a todos los videos y botones del sitio, incluido el botón Enviar
+                        del formulario.</li>
+                    <li><strong>Renombré los archivos de cada laboratorio</strong> para integrarlos
+                        al sitio: <code>contact.html</code> en vez de <code>form.html</code>,
+                        <code>equipment.html</code> en vez de <code>table.html</code>.</li>
+                    <li><strong>Usé Lighthouse</strong> en lugar del verificador indicado, que ya no
+                        respondía.</li>
+                </ul>
+            </section>
+
+            <!-- ===== Erratas detectadas ===== -->
+            <section>
+                <h2>Erratas detectadas en los materiales</h2>
+                <ul>
+                    <li>Los comentarios HTML aparecían con guion largo (<code>&lt;!—</code>) en
+                        lugar de dos guiones normales, lo que impide que funcionen.</li>
+                    <li>Una de las etiquetas <code>track</code> abría con comilla tipográfica y
+                        cerraba con comilla recta, rompiendo esa línea.</li>
+                    <li>Se describía <code>method="post"</code> como envío "de forma segura". POST
+                        no cifra nada: solo evita que los datos aparezcan en la URL.</li>
+                    <li>El laboratorio de video se titula "video y audio" pero no cubre
+                        <code>audio</code> en ningún paso.</li>
+                    <li>La hoja de estilos se nombra <code>mystyles.css</code> en un párrafo y
+                        <code>styles.css</code> en el siguiente.</li>
+                    <li>Se indicaba colocar el <code>script</code> "como elemento hermano de
+                        <code>body</code>", lo cual es imposible en HTML.</li>
+                </ul>
+            </section>
+
+            <!-- ===== Cierre ===== -->
+            <section>
+                <h2>Reflexión final</h2>
+                <p>El sitio pasó de una página con un título y un párrafo a ocho páginas con
+                    navegación coherente, estructura semántica, formulario validado, tablas
+                    ordenables, video con subtítulos propios, hoja de estilos tematizada y
+                    accesibilidad verificada.</p>
+                <p>Lo que más me aportó haber trabajado sobre un solo proyecto es que cada
+                    laboratorio tuvo que convivir con los anteriores. Eso obligó a revisar
+                    decisiones pasadas en lugar de empezar de cero cada vez: el
+                    <code>border="1"</code> que escribí en el laboratorio 5 lo corregí en el 7, y el
+                    HTML semántico del 3 resultó ser la base de la accesibilidad del 9.</p>
+                <p>Si tuviera que quedarme con una idea: <strong>la separación entre contenido y
+                        presentación no es una regla de estilo, es lo que permite que un sitio
+                        crezca.</strong> Cada vez que metí presentación dentro del HTML
+                    &mdash;anchos fijos, <code>border="1"</code>, <code>&lt;br&gt;</code>,
+                    <code>&lt;strong&gt;</code> usado como negrita&mdash; tuve que deshacerlo
+                    después.</p>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+            <p>Última actualización:
+                <time datetime="2026-12-01">1 de diciembre de 2026</time>
+            </p>
+        </footer>
+
+    </div>
+</body>
+
+</html>

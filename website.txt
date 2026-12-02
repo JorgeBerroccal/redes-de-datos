@@ -1,0 +1,667 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Inicio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bienvenido a Redes de Datos</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="topologies.html">Topologías</a></li>
+            <li><a href="osi_model.html">Modelo OSI</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="equipment.html">Equipos</a></li>
+            <li><a href="video.html">Videos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <p>Esta es la página de inicio de <strong>Redes de Datos</strong>. Aquí
+                encontrarás una introducción a cómo se conectan los dispositivos para
+                compartir información.
+            </p>
+            <figure>
+                <img src="diagrama_red.png" alt="Diagrama de una red de computadoras" width="600">
+                <figcaption>Figura 1: Diagrama de una red de computadoras</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+        <p>Última actualización:
+            <time datetime="2026-10-10">10 de octubre de 2026</time>
+        </p>
+    </footer>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Acerca de</title>
+</head>
+
+<body>
+    <header>
+        <h1>Acerca de Redes de Datos</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="topologies.html">Topologías</a></li>
+            <li><a href="osi_model.html">Modelo OSI</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="equipment.html">Equipos</a></li>
+            <li><a href="video.html">Videos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <p>Una <strong>red de datos</strong> es un conjunto de dispositivos conectados entre sí
+                que comparten información y <em>recursos</em>, como archivos, impresoras o el acceso
+                a internet.
+            </p>
+            <aside>
+                <h3>¿Sabías que...?</h3>
+                <p>La primera red de datos fue ARPANET, creada en los años 60 por el Departamento de Defensa de Estados
+                    Unidos.</p>
+            </aside>
+        </section>
+
+        <section>
+            <h2>Tipos de redes según su alcance</h2>
+            <ul>
+                <li><strong>PAN</strong> (Red de Área Personal): conecta dispositivos cercanos,
+                    como por Bluetooth.</li>
+                <li><strong>LAN</strong> (Red de Área Local): cubre una casa, oficina o edificio.</li>
+                <li><strong>MAN</strong> (Red de Área Metropolitana): abarca una ciudad.</li>
+                <li><strong>WAN</strong> (Red de Área Amplia): cubre países o continentes;
+                    internet es la más grande.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Dispositivos de red</h2>
+            <article>
+                <h3>Hub</h3>
+                <p>Reenvía los datos a todos los dispositivos conectados, sin filtrar.</p>
+            </article>
+            <article>
+                <h3>Router</h3>
+                <p>Conecta <em>distintas redes</em> entre sí y dirige los datos hacia su destino.</p>
+            </article>
+            <article>
+                <h3>Switch</h3>
+                <p>Conecta varios dispositivos dentro de una <em>misma red local</em>.</p>
+            </article>
+            <article>
+                <h3>Access Point</h3>
+                <p>Permite que los dispositivos se conecten a la red de forma <em>inalámbrica</em>.</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+        <p>Última actualización:
+            <time datetime="2026-10-10">10 de octubre de 2026</time>
+        </p>
+    </footer>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Topologías</title>
+</head>
+
+<body>
+    <header>
+        <h1>Topologías de red</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="topologies.html">Topologías</a></li>
+            <li><a href="osi_model.html">Modelo OSI</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="equipment.html">Equipos</a></li>
+            <li><a href="video.html">Videos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <p>La <strong>topología</strong> es la forma en que se organizan y conectan los
+                dispositivos dentro de una red. Cada una tiene sus ventajas y desventajas.</p>
+
+            <h2>Principales topologías</h2>
+
+            <article>
+                <h3>Estrella</h3>
+                <p>Todos los dispositivos se conectan a un punto central, normalmente un
+                    <em>switch</em>. Es la más usada hoy en día.
+                </p>
+            </article>
+            <article>
+                <h3>Bus</h3>
+                <p>Todos los equipos comparten un único cable principal. Es sencilla y económica,
+                    pero si el cable falla, cae toda la red.</p>
+            </article>
+            <article>
+                <h3>Anillo</h3>
+                <p>Cada dispositivo se conecta al siguiente formando un círculo cerrado, y los datos
+                    circulan en un solo sentido.</p>
+            </article>
+            <article>
+                <h3>Malla</h3>
+                <p>Cada dispositivo se conecta con varios otros. Es la más resistente a fallos,
+                    pero también la más costosa.</p>
+            </article>
+            <article>
+                <h3>Árbol</h3>
+                <p>Combina varias topologías en estrella conectadas jerárquicamente. Es común en
+                    redes grandes como las de una universidad.</p>
+            </article>
+
+        </section>
+        <section>
+            <h2>Comparación</h2>
+            <table border="1">
+                <caption>Tabla 1: Ventajas y desventajas de las topologías</caption>
+                <thead>
+                    <tr>
+                        <th>Topología</th>
+                        <th>Ventaja</th>
+                        <th>Desventaja</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Estrella</td>
+                        <td>Fácil de ampliar y detectar fallos</td>
+                        <td>Si falla el switch, cae la red</td>
+                    </tr>
+                    <tr>
+                        <td>Bus</td>
+                        <td>Bajo costo y poco cableado</td>
+                        <td>Un corte del cable afecta a todos</td>
+                    </tr>
+                    <tr>
+                        <td>Anillo</td>
+                        <td>Buen rendimiento con tráfico constante</td>
+                        <td>Un nodo caído interrumpe el circuito</td>
+                    </tr>
+                    <tr>
+                        <td>Malla</td>
+                        <td>Muy tolerante a fallos</td>
+                        <td>Costosa y compleja de instalar</td>
+                    </tr>
+                    <tr>
+                        <td>Árbol</td>
+                        <td>Escalable y bien organizada</td>
+                        <td>Depende de los nodos superiores</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+        <p>Última actualización:
+            <time datetime="2026-10-10">10 de octubre de 2026</time>
+        </p>
+    </footer>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Modelo OSI</title>
+</head>
+
+<body>
+    <header>
+        <h1>El modelo OSI</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="topologies.html">Topologías</a></li>
+            <li><a href="osi_model.html">Modelo OSI</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="equipment.html">Equipos</a></li>
+            <li><a href="video.html">Videos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <p>El <strong>modelo OSI</strong> divide la comunicación en una red en siete capas,
+                desde la transmisión física hasta las aplicaciones que usamos a diario.</p>
+
+            <h2>Las 7 capas</h2>
+            <ol>
+                <li><strong>Física</strong>: transmite los bits por el medio (cables, ondas).</li>
+                <li><strong>Enlace de datos</strong>: organiza los datos en tramas y usa las
+                    direcciones MAC.</li>
+                <li><strong>Red</strong>: determina la ruta usando direcciones IP.</li>
+                <li><strong>Transporte</strong>: asegura la entrega con protocolos como TCP y UDP.</li>
+                <li><strong>Sesión</strong>: establece y mantiene la conexión entre equipos.</li>
+                <li><strong>Presentación</strong>: traduce, cifra y comprime los datos.</li>
+                <li><strong>Aplicación</strong>: es la capa que usan programas como el navegador.</li>
+            </ol>
+        </section>
+        <section>
+            <h2>Medios de transmisión</h2>
+            <table border="1">
+                <caption>Tabla 1: Medios de transmisión guiados y no guiados</caption>
+                <thead>
+                    <tr>
+                        <th>Medio</th>
+                        <th>Tipo</th>
+                        <th>Característica</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Fibra óptica</td>
+                        <td>Guiado</td>
+                        <td>Muy alta velocidad, transmite con luz</td>
+                    </tr>
+                    <tr>
+                        <td>Cable UTP</td>
+                        <td>Guiado</td>
+                        <td>Económico, común en redes LAN</td>
+                    </tr>
+                    <tr>
+                        <td>Cable coaxial</td>
+                        <td>Guiado</td>
+                        <td>Usado en televisión por cable e internet</td>
+                    </tr>
+                    <tr>
+                        <td>WiFi</td>
+                        <td>No guiado</td>
+                        <td>Transmite por ondas de radio</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <aside>
+            <h2>Enlaces relacionados</h2>
+            <p>Más información en
+                <a href="https://es.wikipedia.org/wiki/Modelo_OSI" target="_blank">Wikipedia: Modelo OSI</a>.
+            </p>
+        </aside>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+        <p>Última actualización:
+            <time datetime="2026-10-10">10 de octubre de 2026</time>
+        </p>
+    </footer>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Contacto</title>
+</head>
+
+<body>
+    <header>
+        <h1>Contáctenos</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="topologies.html">Topologías</a></li>
+            <li><a href="osi_model.html">Modelo OSI</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="equipment.html">Equipos</a></li>
+            <li><a href="video.html">Videos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <p>Si tiene alguna pregunta o comentario, por favor complete el siguiente formulario y nos pondremos en contacto
+            con usted lo antes posible.
+        </p>
+        <form action="/submit" method="post">
+            <fieldset>
+                <legend>Tus datos</legend>
+                <label for="fullName">Nombre completo:</label><br>
+                <input type="text" id="fullName" name="fullName" placeholder="Jorge Luis Pérez" required><br><br>
+                <label for="email">Correo electrónico:</label><br>
+                <input type="email" id="email" name="email" placeholder="tu.email@ejemplo.com" required><br><br>
+                <label for="age">Edad:</label><br>
+                <input type="number" id="age" name="age" min="0" max="120"><br><br>
+                <label for="dob">Fecha de nacimiento:</label><br>
+                <input type="date" id="dob" name="dob"><br><br>
+                <label for="password">Contraseña (para suscribirte al boletín):</label><br>
+                <input type="password" id="password" name="password"><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>Tu consulta</legend>
+                <label for="message">Mensaje:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" placeholder="Escribe tu mensaje aquí..."
+                    required></textarea><br><br>
+                <label for="color">Color para resaltar en diagramas de red:</label><br>
+                <input type="color" id="color" name="color"><br><br>
+
+                <label for="rangeDemo">¿Qué tan útil te resultó el sitio? (1-10):</label><br>
+                <input type="range" id="rangeDemo" name="rangeDemo" min="1" max="10"><br><br>
+
+                <label for="fileUpload">Adjunta un diagrama de tu red:</label><br>
+                <input type="file" id="fileUpload" name="fileUpload"><br><br>
+            </fieldset>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+        <p>Última actualización:
+            <time datetime="2026-10-10">10 de octubre de 2026</time>
+        </p>
+    </footer>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            for (let [name, value] of formData.entries()) {
+                console.log(`${name}: ${value}`);
+            }
+        });
+    </script>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Equipos</title>
+</head>
+
+<body>
+    <header>
+        <h1>Equipos de Red</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="topologies.html">Topologías</a></li>
+            <li><a href="osi_model.html">Modelo OSI</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="equipment.html">Equipos</a></li>
+            <li><a href="video.html">Videos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <p>Los equipos de redes de datos (también llamados dispositivos o hardware de red) son los componentes físicos y
+            herramientas que
+            permiten interconectar ordenadores, servidores y otros aparatos para compartir información,
+            recursos y acceder a internet.
+        </p>
+        <table border="1">
+            <caption>Tabla 1: Equipos necesarios para una red LAN</caption>
+            <thead>
+                <tr>
+                    <th>Dispositivo</th>
+                    <th>Función</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Router</td>
+                    <td>Conecta distintas redes</td>
+                    <td>S/ 250.00</td>
+                </tr>
+                <tr>
+                    <td>Switch</td>
+                    <td>Conecta dispositivos dentro de una misma red</td>
+                    <td>S/ 180.00</td>
+                </tr>
+                <tr>
+                    <td>Firewall</td>
+                    <td>Protege la red contra amenazas</td>
+                    <td>S/ 300.00</td>
+                </tr>
+                <tr>
+                    <td>Access Point</td>
+                    <td>Permite la conexión inalámbrica a la red</td>
+                    <td>S/ 150.00</td>
+                </tr>
+                <tr>
+                    <td>Servidor</td>
+                    <td>Almacena y gestiona datos y servicios</td>
+                    <td>S/ 500.00</td>
+                </tr>
+                <tr>
+                    <td>Cable UTP (305m)</td>
+                    <td>Transmite datos entre dispositivos</td>
+                    <td>S/ 100.00</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total:</td>
+                    <td>S/ 1480.00</td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+        <p>Última actualización:
+            <time datetime="2026-10-10">10 de octubre de 2026</time>
+        </p>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const table = document.querySelector('table');
+            const headers = table.querySelectorAll('th');
+            const tbody = table.querySelector('tbody');
+
+            headers.forEach((header, index) => {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', () => {
+                    const rows = Array.from(tbody.querySelectorAll('tr'));
+                    const isPriceColumn = index === 2;
+
+                    const sortedRows = rows.sort((a, b) => {
+                        const aText = a.children[index].textContent.trim();
+                        const bText = b.children[index].textContent.trim();
+                        if (isPriceColumn) {
+                            const aNum = parseFloat(aText.replace(/[^0-9.]/g, ''));
+                            const bNum = parseFloat(bText.replace(/[^0-9.]/g, ''));
+                            return aNum - bNum;
+                        } else {
+                            return aText.localeCompare(bText);
+                        }
+                    });
+
+                    tbody.innerHTML = '';
+                    sortedRows.forEach(row => tbody.appendChild(row));
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Videos</title>
+
+    <style>
+        .player {
+            width: 480px;
+            margin: 20px 0;
+            font-family: sans-serif;
+            background: #222;
+            padding: 10px;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .player video {
+            width: 100%;
+            display: block;
+            border-radius: 6px;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 8px;
+        }
+
+        .controls button {
+            background: #444;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .controls button.active {
+            background: #0a7;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Videos sobre Redes de Datos</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="topologies.html">Topologías</a></li>
+            <li><a href="osi_model.html">Modelo OSI</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+            <li><a href="equipment.html">Equipos</a></li>
+            <li><a href="video.html">Videos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <p>En esta sección encontrarás videos explicativos sobre los conceptos más importantes de las redes de datos.
+        </p>
+        <section>
+            <h2>Video 1: Introducción a las Redes de Datos</h2>
+            <video width="480" controls poster="red_demo_poster.png">
+                <source src="red_demo.mp4" type="video/mp4">
+                <track src="red_demo_es.vtt" kind="subtitles" srclang="es" label="Español" default>
+                Tu navegador no soporta la reproducción de videos.
+            </video>
+        </section>
+        <section>
+            <h2>Video 2: Ingenieros de tecnologías de la información</h2>
+            <video width="480" controls poster="ingenieros_red_poster.png">
+                <source src="ingenieros_red.mp4" type="video/mp4">
+                <track src="ingenieros_red_es.vtt" kind="subtitles" srclang="es" label="Español" default>
+                Tu navegador no soporta la reproducción de videos.
+            </video>
+        </section>
+
+        <section>
+            <h2>Video 3: Reproductor personalizado</h2>
+            <p>Este reproductor no usa los controles del navegador, sino botones
+                propios programados con JavaScript.</p>
+
+            <div class="player">
+                <video id="miVideo" src="desarrolladores_red.mp4"></video>
+                <div class="controls">
+                    <button id="play">Reproducir</button>
+                    <button id="skip">+5s</button>
+                    <button id="loop">Repetir: no</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+        <p>Última actualización:
+            <time datetime="2026-10-10">10 de octubre de 2026</time>
+        </p>
+    </footer>
+
+    <script>
+        const video = document.getElementById("miVideo");
+        const playBtn = document.getElementById("play");
+        const skipBtn = document.getElementById("skip");
+        const loopBtn = document.getElementById("loop");
+
+        playBtn.onclick = () => {
+            if (video.paused) {
+                video.play();
+                playBtn.textContent = "Pausar";
+            } else {
+                video.pause();
+                playBtn.textContent = "Reproducir";
+            }
+        };
+
+        skipBtn.onclick = () => {
+            video.currentTime += 5;
+        };
+
+        loopBtn.onclick = () => {
+            video.loop = !video.loop;
+            loopBtn.textContent = video.loop ? "Repetir: sí" : "Repetir: no";
+            loopBtn.classList.toggle("active", video.loop);
+        };
+    </script>
+</body>
+
+</html>

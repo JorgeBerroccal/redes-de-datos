@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Videos</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <a href="#contenido" class="saltar">Saltar al contenido principal</a>
+
+        <header>
+            <h1>Videos sobre Redes de Datos</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="topologies.html">Topologías</a></li>
+                <li><a href="osi_model.html">Modelo OSI</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li><a href="equipment.html">Equipos</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+            </ul>
+        </nav>
+
+        <main id="contenido">
+            <p>En esta sección encontrarás videos explicativos sobre los conceptos más
+                importantes de las redes de datos.</p>
+
+            <section>
+                <h2>Video 1: Introducción a las Redes de Datos</h2>
+                <video controls poster="red_demo_poster.png">
+                    <source src="red_demo.mp4" type="video/mp4">
+                    <track src="red_demo_es.vtt" kind="subtitles" srclang="es" label="Español" default>
+                    Tu navegador no soporta la reproducción de videos.
+                </video>
+            </section>
+
+            <section>
+                <h2>Video 2: Ingenieros de tecnologías de la información</h2>
+                <video controls poster="ingenieros_red_poster.png">
+                    <source src="ingenieros_red.mp4" type="video/mp4">
+                    <track src="ingenieros_red_es.vtt" kind="subtitles" srclang="es" label="Español" default>
+                    Tu navegador no soporta la reproducción de videos.
+                </video>
+            </section>
+
+            <section>
+                <h2>Video 3: Reproductor personalizado</h2>
+                <p>Este reproductor no usa los controles del navegador, sino botones
+                    propios programados con JavaScript.</p>
+
+                <div class="player">
+                    <video id="miVideo" src="desarrolladores_red.mp4"></video>
+                    <div class="controls">
+                        <button id="play">Reproducir</button>
+                        <button id="skip">+5s</button>
+                        <button id="loop">Repetir: no</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+            <p>Última actualización:
+                <time datetime="2026-12-01">1 de diciembre de 2026</time>
+            </p>
+        </footer>
+
+    </div>
+
+    <script>
+        const video = document.getElementById("miVideo");
+        const playBtn = document.getElementById("play");
+        const skipBtn = document.getElementById("skip");
+        const loopBtn = document.getElementById("loop");
+
+        playBtn.onclick = () => {
+            if (video.paused) {
+                video.play();
+                playBtn.textContent = "Pausar";
+            } else {
+                video.pause();
+                playBtn.textContent = "Reproducir";
+            }
+        };
+
+        skipBtn.onclick = () => {
+            video.currentTime += 5;
+        };
+
+        loopBtn.onclick = () => {
+            video.loop = !video.loop;
+            loopBtn.textContent = video.loop ? "Repetir: sí" : "Repetir: no";
+            loopBtn.classList.toggle("active", video.loop);
+        };
+    </script>
+</body>
+
+</html>

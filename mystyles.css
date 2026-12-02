@@ -1,0 +1,341 @@
+/* =========================================================
+   Redes de Datos - Hoja de estilos del sitio
+   Jorge Luis - Laboratorios de Desarrollo Web (IS-882)
+   ========================================================= */
+
+/* ===== Variables de tema ===== */
+:root {
+    --color-primario: #1B3A5C;
+    --color-acento: #15607A;
+    --color-decorativo: #2E86AB;
+    --color-fondo: #F5F7FA;
+    --color-superficie: #FFFFFF;
+    --color-texto: #222222;
+    --color-texto-suave: #555555;
+    --color-borde: #D0D7DE;
+    --color-activo: #0A7A55;
+
+    --fuente-base: Arial, Helvetica, sans-serif;
+    --espacio: 20px;
+}
+
+/* ===== Estilos generales (se heredan a toda la página) ===== */
+body {
+    font-family: var(--fuente-base);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+    margin: 0;
+    padding: var(--espacio);
+}
+
+/* ===== Títulos ===== */
+h1 {
+    color: var(--color-primario);
+    font-size: 32px;
+    text-align: center;
+}
+
+h2 {
+    color: var(--color-primario);
+    font-size: 28px;
+    margin-top: var(--espacio);
+    text-align: center;
+}
+
+h3 {
+    color: var(--color-acento);
+    font-size: 20px;
+}
+
+/* ===== Barra de navegación ===== */
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav a {
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ===== Bloques de contenido ===== */
+section {
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    padding: 15px;
+    margin-bottom: var(--espacio);
+}
+
+/* ===== Nota complementaria ===== */
+aside {
+    background-color: var(--color-fondo);
+    border-left: 4px solid var(--color-decorativo);
+    padding: 10px 15px;
+}
+
+/* ===== Clase del laboratorio de introducción a CSS ===== */
+.ital-sans {
+    font-style: italic;
+    font-family: var(--fuente-base);
+}
+
+/* ===== Identificador ===== */
+#titulo-principal {
+    border-bottom: 3px solid var(--color-decorativo);
+    padding-bottom: 10px;
+}
+
+/* ===== Pie de página ===== */
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: var(--color-texto-suave);
+    border-top: 1px solid var(--color-borde);
+    padding-top: 15px;
+    margin-top: 30px;
+}
+
+/* ===== Imágenes y figuras ===== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: var(--espacio) 0;
+    text-align: center;
+}
+
+figure img {
+    width: 600px;
+}
+
+figcaption {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--color-texto-suave);
+    margin-top: 8px;
+}
+
+/* ===== Video ===== */
+video {
+    width: 480px;
+    max-width: 100%;
+}
+
+/* ===== Tablas ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: var(--espacio) 0;
+    background-color: var(--color-superficie);
+}
+
+caption {
+    font-weight: bold;
+    color: var(--color-primario);
+    margin-bottom: 10px;
+}
+
+th,
+td {
+    border: 1px solid var(--color-borde);
+    padding: 10px;
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--color-primario);
+    color: var(--color-superficie);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--color-fondo);
+}
+
+tfoot td {
+    font-weight: bold;
+    background-color: #EAEEF2;
+}
+
+/* ===== Formulario ===== */
+fieldset {
+    border: 1px solid var(--color-borde);
+    background-color: var(--color-superficie);
+    padding: 15px;
+    margin-bottom: var(--espacio);
+}
+
+legend {
+    color: var(--color-primario);
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input,
+textarea {
+    display: block;
+    margin-top: 4px;
+    padding: 6px;
+    border: 1px solid var(--color-borde);
+    font-family: inherit;
+    font-size: 15px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 500px;
+}
+
+button {
+    background-color: var(--color-primario);
+    color: var(--color-superficie);
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* ===== Rejilla principal de la página ===== */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espacio);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.container > header,
+.container > nav,
+.container > main,
+.container > footer {
+    grid-column: 1 / -1;
+}
+
+/* ===== Rejilla de tarjetas ===== */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    grid-auto-rows: minmax(120px, auto);
+}
+
+.tarjetas > h2,
+.tarjetas > p {
+    grid-column: 1 / -1;
+}
+
+.tarjetas article {
+    background-color: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    padding: 12px;
+    margin: 0;
+}
+
+.tarjetas article h3 {
+    margin-top: 0;
+}
+
+/* Bloque destacado: ocupa dos columnas y dos filas */
+.destacada {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* ===== Accesibilidad ===== */
+
+/* Enlace para saltar la navegación (visible solo al recibir el foco) */
+.saltar {
+    position: absolute;
+    left: -9999px;
+}
+
+.saltar:focus {
+    position: static;
+    display: inline-block;
+    background-color: var(--color-primario);
+    color: var(--color-superficie);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Foco visible en todo lo interactivo */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 2px;
+}
+
+/* ===== Reproductor de video personalizado ===== */
+.player {
+    width: 480px;
+    max-width: 100%;
+    margin: var(--espacio) 0;
+    font-family: var(--fuente-base);
+    background: var(--color-primario);
+    padding: 10px;
+    border-radius: 8px;
+    color: var(--color-superficie);
+}
+
+.player video {
+    width: 100%;
+    display: block;
+    border-radius: 6px;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.controls button {
+    background: var(--color-acento);
+    color: var(--color-superficie);
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.controls button.active {
+    background: var(--color-activo);
+}
+
+/* ===== Portafolio de evidencias ===== */
+.evidencia {
+    background-color: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    padding: 10px;
+}
+
+.evidencia img {
+    width: auto;
+    max-width: 100%;
+    border: 1px solid var(--color-borde);
+    background-color: var(--color-superficie);
+}
+
+code {
+    background-color: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    padding: 1px 4px;
+    font-size: 14px;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Contacto</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+
+<body>
+    <div class="container">
+        <a href="#contenido" class="saltar">Saltar al contenido principal</a>
+        <header>
+            <h1>Contáctenos</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="topologies.html">Topologías</a></li>
+                <li><a href="osi_model.html">Modelo OSI</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li><a href="equipment.html">Equipos</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+            </ul>
+        </nav>
+
+        <main id="contenido">
+            <p>Si tiene alguna pregunta o comentario, por favor complete el siguiente formulario y nos pondremos en
+                contacto
+                con usted lo antes posible.
+            </p>
+            <form action="/submit" method="post">
+                <fieldset>
+                    <legend>Tus datos</legend>
+                    <label for="fullName">Nombre completo:</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Jorge Luis Pérez" required>
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tu.email@ejemplo.com" required>
+                    <label for="age">Edad:</label>
+                    <input type="number" id="age" name="age" min="0" max="120">
+                    <label for="dob">Fecha de nacimiento:</label>
+                    <input type="date" id="dob" name="dob">
+                    <label for="password">Contraseña (para suscribirte al boletín):</label>
+                    <input type="password" id="password" name="password">
+                </fieldset>
+                <fieldset>
+                    <legend>Tu consulta</legend>
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Escribe tu mensaje aquí..."
+                        required></textarea>
+                    <label for="color">Color para resaltar en diagramas de red:</label>
+                    <input type="color" id="color" name="color">
+                    <label for="rangeDemo">¿Qué tan útil te resultó el sitio? (1-10):</label>
+                    <input type="range" id="rangeDemo" name="rangeDemo" min="1" max="10">
+                    <label for="fileUpload">Adjunta un diagrama de tu red:</label>
+                    <input type="file" id="fileUpload" name="fileUpload">
+                </fieldset>
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+        <footer>
+            <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+            <p>Última actualización:
+                <time datetime="2026-12-01">1 de diciembre de 2026</time>
+            </p>
+        </footer>
+    </div>
+    <script>
+        document.querySelector('form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            for (let [name, value] of formData.entries()) {
+                console.log(`${name}: ${value}`);
+            }
+        });
+    </script>
+</body>
+
+</html>

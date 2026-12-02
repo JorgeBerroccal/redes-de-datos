@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Topologías</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+
+<body>
+    <div class="container">
+        <a href="#contenido" class="saltar">Saltar al contenido principal</a>
+        <header>
+            <h1>Topologías de red</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="topologies.html">Topologías</a></li>
+                <li><a href="osi_model.html">Modelo OSI</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li><a href="equipment.html">Equipos</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+            </ul>
+        </nav>
+        <main id="contenido">
+            <section class="tarjetas">
+                <p>La <strong>topología</strong> es la forma en que se organizan y conectan los
+                    dispositivos dentro de una red. Cada una tiene sus ventajas y desventajas.</p>
+
+                <h2>Principales topologías</h2>
+
+                <article class="destacada">
+                    <h3>Estrella</h3>
+                    <p>Todos los dispositivos se conectan a un punto central, normalmente un
+                        <em>switch</em>. Es la más usada hoy en día.
+                    </p>
+                </article>
+                <article>
+                    <h3>Bus</h3>
+                    <p>Todos los equipos comparten un único cable principal. Es sencilla y económica,
+                        pero si el cable falla, cae toda la red.</p>
+                </article>
+                <article>
+                    <h3>Anillo</h3>
+                    <p>Cada dispositivo se conecta al siguiente formando un círculo cerrado, y los datos
+                        circulan en un solo sentido.</p>
+                </article>
+                <article>
+                    <h3>Malla</h3>
+                    <p>Cada dispositivo se conecta con varios otros. Es la más resistente a fallos,
+                        pero también la más costosa.</p>
+                </article>
+                <article>
+                    <h3>Árbol</h3>
+                    <p>Combina varias topologías en estrella conectadas jerárquicamente. Es común en
+                        redes grandes como las de una universidad.</p>
+                </article>
+
+            </section>
+            <section>
+                <h2>Comparación</h2>
+                <table>
+                    <caption>Tabla 1: Ventajas y desventajas de las topologías</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Topología</th>
+                            <th scope="col">Ventaja</th>
+                            <th scope="col">Desventaja</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Estrella</td>
+                            <td>Fácil de ampliar y detectar fallos</td>
+                            <td>Si falla el switch, cae la red</td>
+                        </tr>
+                        <tr>
+                            <td>Bus</td>
+                            <td>Bajo costo y poco cableado</td>
+                            <td>Un corte del cable afecta a todos</td>
+                        </tr>
+                        <tr>
+                            <td>Anillo</td>
+                            <td>Buen rendimiento con tráfico constante</td>
+                            <td>Un nodo caído interrumpe el circuito</td>
+                        </tr>
+                        <tr>
+                            <td>Malla</td>
+                            <td>Muy tolerante a fallos</td>
+                            <td>Costosa y compleja de instalar</td>
+                        </tr>
+                        <tr>
+                            <td>Árbol</td>
+                            <td>Escalable y bien organizada</td>
+                            <td>Depende de los nodos superiores</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+            <p>Última actualización:
+                <time datetime="2026-12-1">1 de diciembre de 2026</time>
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>

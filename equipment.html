@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Datos - Equipos</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+
+<body>
+    <div class="container">
+        <a href="#contenido" class="saltar">Saltar al contenido principal</a>
+        <header>
+            <h1>Equipos de Red</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="topologies.html">Topologías</a></li>
+                <li><a href="osi_model.html">Modelo OSI</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li><a href="equipment.html">Equipos</a></li>
+                <li><a href="video.html">Videos</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+            </ul>
+        </nav>
+        <main id="contenido">
+            <p>Los equipos de redes de datos (también llamados dispositivos o hardware de red) son los componentes
+                físicos y
+                herramientas que
+                permiten interconectar ordenadores, servidores y otros aparatos para compartir información,
+                recursos y acceder a internet.
+            </p>
+            <table>
+                <caption>Tabla 1: Equipos necesarios para una red LAN</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Dispositivo</th>
+                        <th scope="col">Función</th>
+                        <th scope="col">Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Router</td>
+                        <td>Conecta distintas redes</td>
+                        <td>S/ 250.00</td>
+                    </tr>
+                    <tr>
+                        <td>Switch</td>
+                        <td>Conecta dispositivos dentro de una misma red</td>
+                        <td>S/ 180.00</td>
+                    </tr>
+                    <tr>
+                        <td>Firewall</td>
+                        <td>Protege la red contra amenazas</td>
+                        <td>S/ 300.00</td>
+                    </tr>
+                    <tr>
+                        <td>Access Point</td>
+                        <td>Permite la conexión inalámbrica a la red</td>
+                        <td>S/ 150.00</td>
+                    </tr>
+                    <tr>
+                        <td>Servidor</td>
+                        <td>Almacena y gestiona datos y servicios</td>
+                        <td>S/ 500.00</td>
+                    </tr>
+                    <tr>
+                        <td>Cable UTP (305m)</td>
+                        <td>Transmite datos entre dispositivos</td>
+                        <td>S/ 100.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total:</td>
+                        <td>S/ 1480.00</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </main>
+        <footer>
+            <hr>
+            <p>&copy;2026 <strong>Jorge Luis.</strong> Todos los derechos reservados.</p>
+            <p>Última actualización:
+                <time datetime="2026-12-01">1 de diciembre de 2026</time>
+            </p>
+        </footer>
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const table = document.querySelector('table');
+                const headers = table.querySelectorAll('th');
+                const tbody = table.querySelector('tbody');
+
+                headers.forEach((header, index) => {
+                    header.style.cursor = 'pointer';
+                    header.addEventListener('click', () => {
+                        const rows = Array.from(tbody.querySelectorAll('tr'));
+                        const isPriceColumn = index === 2;
+
+                        const sortedRows = rows.sort((a, b) => {
+                            const aText = a.children[index].textContent.trim();
+                            const bText = b.children[index].textContent.trim();
+                            if (isPriceColumn) {
+                                const aNum = parseFloat(aText.replace(/[^0-9.]/g, ''));
+                                const bNum = parseFloat(bText.replace(/[^0-9.]/g, ''));
+                                return aNum - bNum;
+                            } else {
+                                return aText.localeCompare(bText);
+                            }
+                        });
+
+                        tbody.innerHTML = '';
+                        sortedRows.forEach(row => tbody.appendChild(row));
+                    });
+                });
+            });
+        </script>
+    </div>
+</body>
+
+</html>
